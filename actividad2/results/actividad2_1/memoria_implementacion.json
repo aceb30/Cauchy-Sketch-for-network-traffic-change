@@ -1,0 +1,11 @@
+{
+  "accuracy_cache_payload_bytes": 65536,
+  "accuracy_sketch_values_bytes": 4096,
+  "accuracy_row_seeds_bytes": 4096,
+  "accuracy_window_objects_bytes": 32832,
+  "accuracy_estimator_scratch_max_bytes": 4096,
+  "accuracy_sketch_and_cache_objects_bytes": 112,
+  "scan_block_bytes": 98304,
+  "benchmark_first_vector_bytes": 4096,
+  "benchmark_distance_count_full": 14
+}

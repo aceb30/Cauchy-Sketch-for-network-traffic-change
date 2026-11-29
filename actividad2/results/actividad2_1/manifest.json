@@ -1,0 +1,77 @@
+{
+  "mode": "full",
+  "trace": {
+    "path": "/home/ethan/Projects/Cauchy-Sketch-for-network-traffic-change/data/201801261400.bin",
+    "bytes": 2452851288,
+    "mtime_ns": 1795885946327975876,
+    "device": 2050,
+    "inode": 923191,
+    "packets": 102202137,
+    "start_us": 1516942800390365,
+    "duration_us": 899927250,
+    "used_packets": 102202137,
+    "used_duration_us": 899927250
+  },
+  "compiler": "/usr/bin/g++",
+  "compiler_version": "g++ (Ubuntu 15.2.0-16ubuntu1) 15.2.0\nCopyright (C) 2025 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.\n\n",
+  "flags": [
+    "-std=c++20",
+    "-O3",
+    "-DNDEBUG",
+    "-Wall",
+    "-Wextra",
+    "-Wpedantic"
+  ],
+  "python": "3.14.4",
+  "packages": {
+    "numpy": "2.5.5",
+    "pandas": "3.1.1",
+    "scipy": "1.18.1",
+    "matplotlib": "3.11.2"
+  },
+  "system": "Linux-7.0.0-44-generic-x86_64-inconnu-with-glibc2.43",
+  "cpu": "CPU CORE SOCKET ONLINE\n  0    0      0    oui\n  1    1      0    oui\n  2    2      0    oui\n  3    3      0    oui\n",
+  "cpu_affinity": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "cpu_model": "11th Gen Intel(R) Core(TM) i7-1165G7 @ 2.80GHz",
+  "workers": 3,
+  "durations": [
+    10,
+    30,
+    60,
+    120
+  ],
+  "widths": [
+    32,
+    128,
+    512
+  ],
+  "seeds": [
+    42,
+    123,
+    456,
+    789,
+    2026
+  ],
+  "benchmark_capacities": [
+    0,
+    256,
+    4096,
+    65536
+  ],
+  "repetitions": 1,
+  "accuracy_capacity": 4096,
+  "source_sha256": {
+    "run.py": "db02fd5bb62184c55ec85ff8edea3046210901ff6115c72cfbeeac30a8a3528f",
+    "intervals.cpp": "bd55fbd201bae9cb9aeeb34461dbb250e7abfca3bb5da97af87600bf2ca4ec30",
+    "analysis.py": "f0cdd2f5826ccebbe3872ad7f273233e8874286d98ebfb2c9ee6cb2d9460b3df",
+    "test_pipeline.py": "75c0eaa0a07db9b34448f19137c048fba20bff1de285af505a4851fda1812835",
+    "exact_ref.cpp": "5b0f07b887507c446326c1c252f1920c3adcfe127417cda11222a287689f1c7c",
+    "cauchySketch.hpp": "964f21eae961e772f076ce6c13a210698273be6d70f8eb2fcf21aea33df7b754",
+    "cache.hpp": "0ea4e21b20407f5f4ee033b01f9874539ce5b69ae44f7a7cf55a40d494247388"
+  }
+}

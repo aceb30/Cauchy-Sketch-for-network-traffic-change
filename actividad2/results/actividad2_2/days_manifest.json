@@ -1,0 +1,77 @@
+{
+  "config": {
+    "T": 60,
+    "k": 512,
+    "cache": 4096,
+    "seed": 42,
+    "other_seed": 123,
+    "traces": {
+      "25": {
+        "path": "/home/ethan/Projects/Cauchy-Sketch-for-network-traffic-change/data/201801251400.bin",
+        "bytes": 2488902288,
+        "mtime_ns": 1795885500857514822,
+        "device": 2050,
+        "inode": 923190,
+        "packets": 103704262,
+        "start_us": 1516856400350310,
+        "duration_us": 900053905,
+        "used_packets": 103704262,
+        "used_duration_us": 900053905
+      },
+      "26": {
+        "path": "/home/ethan/Projects/Cauchy-Sketch-for-network-traffic-change/data/201801261400.bin",
+        "bytes": 2452851288,
+        "mtime_ns": 1795885946327975876,
+        "device": 2050,
+        "inode": 923191,
+        "packets": 102202137,
+        "start_us": 1516942800390365,
+        "duration_us": 899927250,
+        "used_packets": 102202137,
+        "used_duration_us": 899927250
+      },
+      "30": {
+        "path": "/home/ethan/Projects/Cauchy-Sketch-for-network-traffic-change/data/201801301400.bin",
+        "bytes": 2236098312,
+        "mtime_ns": 1795886345200924811,
+        "device": 2050,
+        "inode": 923192,
+        "packets": 93170763,
+        "start_us": 1517288400307323,
+        "duration_us": 899932373,
+        "used_packets": 93170763,
+        "used_duration_us": 899932373
+      }
+    },
+    "baseline_sha256": "68b685671011d168ea8c0c921e0b08367ff7f2bdfc51d3edf872f63f497b9634"
+  },
+  "seconds": {
+    "compilation": 2.847112602001289,
+    "interval_scan": 1356.57,
+    "exact_merge": 18.2558,
+    "characterization": 19.5792
+  },
+  "compiler": "g++ (Ubuntu 15.2.0-16ubuntu1) 15.2.0",
+  "compiler_flags": [
+    "-std=c++20",
+    "-O3",
+    "-DNDEBUG",
+    "-Wall",
+    "-Wextra",
+    "-Wpedantic"
+  ],
+  "python": "3.14.4",
+  "platform": "Linux-7.0.0-44-generic-x86_64-inconnu-with-glibc2.43",
+  "packages": {
+    "numpy": "2.5.5",
+    "pandas": "3.1.1",
+    "matplotlib": "3.11.2"
+  },
+  "source_sha256": {
+    "compare_days.cpp": "b9b16c664a45cfa727528ced3cf21c11ea281d403221692a7b5b14dbe2a0cc41",
+    "run_days.py": "d6f8db89689e4ddafe4ce8855fa66a099519bf653d62724170bde566225291b4",
+    "days_analysis.py": "6d941924328c60c08c87c2047922e3a73b5c1235a9d12ce7452e0bbaafc44490",
+    "cache.hpp": "0ea4e21b20407f5f4ee033b01f9874539ce5b69ae44f7a7cf55a40d494247388",
+    "cauchySketch.hpp": "964f21eae961e772f076ce6c13a210698273be6d70f8eb2fcf21aea33df7b754"
+  }
+}
