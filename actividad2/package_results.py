@@ -56,11 +56,16 @@ def main():
         paths = [source / name for name in activity21_files(source, parser)]
     else:
         from analysis_activity22 import FIGURE_NAMES, RAW_FILES, TABLE_NAMES
+        from run_activity22 import GLOBAL_TABLES
 
         derived = args.derived.resolve() if args.derived else source
         paths = [source / name for name in RAW_FILES]
         paths += [derived / f"{name}.csv" for name in TABLE_NAMES]
         paths += [derived / f"{name}.{extension}" for name in FIGURE_NAMES for extension in ("png", "pdf")]
+
+        global_tables = [source / name for name in GLOBAL_TABLES]
+        if any(path.exists() for path in global_tables):
+            paths += global_tables
 
     missing = [str(path) for path in paths if not path.is_file()]
     if missing:
